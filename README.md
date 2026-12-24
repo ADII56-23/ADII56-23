@@ -2,7 +2,7 @@
 <!-- Dynamic Typing Tagline -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Frontend+%26+UI%2FUX+Developer+Building+AI-Powered+Apps;Shipping+with+React%2C+TypeScript%2C+JavaScript+%26+Python;Real-Time+Platforms%2C+LLM+Workflows+%26+Clean+Interfaces;Open+to+SDE+%2F+Frontend+%2F+UI-UX+Internships" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Aditya+Kumar+Nayak;Frontend+%26+UI%2FUX+Developer+Building+AI-Powered+Apps;Shipping+with+React%2C+TypeScript%2C+JavaScript+%26+Python;Real-Time+Platforms%2C+LLM+Workflows+%26+Clean+Interfaces;Open+to+SDE+%2F+Frontend+%2F+UI-UX+Internships" alt="Typing SVG" />
   </a>
 </p>
 
