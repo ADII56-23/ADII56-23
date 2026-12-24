@@ -87,19 +87,8 @@
       <p><a href="https://github.com/ADII56-23/holistic_Interview">View Repository →</a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><b><a href="https://github.com/ADII56-23/Hk15_Team-byte_kissanAI">KissanAI</a></b></p>
-      <p>Intelligent agricultural decision-support system converting farm data into actionable operational plans with ML and LLM insights.</p>
-      <p><code>TypeScript</code> <code>Machine Learning</code> <code>LLM</code></p>
-      <p><a href="https://github.com/ADII56-23/Hk15_Team-byte_kissanAI">View Repository →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b><a href="https://github.com/ADII56-23/public-Grievence-system"> Public Grievance System</a></b></p>
-      <p>Multilingual AI civic grievance portal with automated complaint classification, departmental routing, citizen tracking, and officer dashboards.</p>
-      <p><code>JavaScript</code> <code>AI / NLP</code> <code>Civic Tech</code></p>
-      <p><a href="https://github.com/ADII56-23/public-Grievence-system">View Repository →</a></p>
-    </td>
+ 
+    
   </tr>
 </table>
 
