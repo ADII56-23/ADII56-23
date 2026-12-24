@@ -1,7 +1,3 @@
-<!-- Hero Banner -->
-<p align="center">
-  <img src="./assets/banner.svg" alt="Aditya Kumar Nayak Banner" width="100%" />
-</p>
 
 <!-- Dynamic Typing Tagline -->
 <p align="center">
@@ -196,5 +192,5 @@
 
 <!-- Footer Wave -->
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
+  <img src="./footer.svg" width="100%" alt="Footer Banner" />
 </p>
