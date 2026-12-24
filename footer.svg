@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="100%" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="1200" height="90" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <path d="M0,45 C300,90 600,0 900,45 C1050,68 1140,52 1200,35 L1200,90 L0,90 Z" fill="url(#footerGrad)" fill-opacity="0.35" />
+    <path d="M0,62 C340,20 680,95 1020,45 C1110,32 1165,44 1200,52 L1200,90 L0,90 Z" fill="url(#footerGrad)" fill-opacity="0.85" />
+  </g>
+</svg>
+
