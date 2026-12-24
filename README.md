@@ -76,8 +76,7 @@
       <p><b><a href="https://github.com/ADII56-23/Codeswap-Arena"> Codeswap Arena</a></b></p>
       <p>Real-time multiplayer coding competition platform where teams create, swap, debug, and solve challenges across multiple languages.</p>
       <p><code>Fullstack</code> <code>Real-Time Web</code> <code>Multiplayer</code></p>
-      <p><a href="https://github.com/ADII56-23/Codeswap-Arena">View Repository →</a>
-      <br>
+      <p>
       <a href="https://codeswap-arena-smoky.vercel.app/">Live Demo →</a>    
   </p>
     </td>
